@@ -1,5 +1,11 @@
 # Changelog
 
+## v0.1.34 (2026-12-25)
+
+- The Windows binary no longer needs the Visual C++ Redistributable. On
+  machines without it, `claude-history` failed to start because
+  `VCRUNTIME140.dll` was missing
+
 ## v0.1.33 (2026-11-09)
 
 - Search covers the start of every tool result (command output, fetched

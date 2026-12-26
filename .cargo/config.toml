@@ -1,0 +1,4 @@
+# Link the MSVC runtime into the Windows binary, so it runs on machines without
+# the Visual C++ Redistributable (otherwise: missing VCRUNTIME140.dll).
+[target.x86_64-pc-windows-msvc]
+rustflags = ["-C", "target-feature=+crt-static"]
